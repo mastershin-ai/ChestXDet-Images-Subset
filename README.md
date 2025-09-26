@@ -1,0 +1,2 @@
+- This repo contains downloaded train/test images for Chest X Detection for easy access.
+- https://github.com/Deepwise-AILab/ChestX-Det-Dataset
